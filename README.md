@@ -4,10 +4,10 @@
 
 ### Benchmarking Physical Plausibility of Robot World Models
 
-[![Paper](https://img.shields.io/badge/arXiv-coming_soon-b31b1b.svg)](https://roboprobe-bench.github.io/#abstract)
-[![Project Page](https://img.shields.io/badge/Project-Page-1f5fbf)](https://roboprobe-bench.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-Code_coming_soon-181717?logo=github)](https://github.com/roboprobe-bench)
-[![Benchmark](https://img.shields.io/badge/RP--Bench-891_videos-c9a227)](https://roboprobe-bench.github.io/#overview)
+[![Paper](https://img.shields.io/badge/arXiv-coming_soon-b31b1b.svg)](https://rpbench.github.io/roboprobe/#abstract)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f5fbf)](https://rpbench.github.io/roboprobe/)
+[![GitHub](https://img.shields.io/badge/GitHub-Code_coming_soon-181717?logo=github)](https://github.com/rpbench/roboprobe)
+[![Benchmark](https://img.shields.io/badge/RP--Bench-891_videos-c9a227)](https://rpbench.github.io/roboprobe/#overview)
 
 Five physical laws. Evidence-grounded metrics. An agent that audits them.
 
@@ -17,7 +17,7 @@ Five physical laws. Evidence-grounded metrics. An agent that audits them.
 
 ## Links
 
-- Project page: [roboprobe-bench.github.io](https://roboprobe-bench.github.io)
+- Project page: [rpbench.github.io/roboprobe](https://rpbench.github.io/roboprobe/)
 - Paper: coming soon
 - Code and RP-Bench: coming soon
 
@@ -55,7 +55,7 @@ frame error, averaged over the five laws, is 3.9 frames.
 ## Examples
 
 Labelled violations for all five laws, each with the annotated frame, RoboProbe's frame and Gemini's frame on one
-timeline, are on the [project page](https://roboprobe-bench.github.io/#examples).
+timeline, are on the [project page](https://rpbench.github.io/roboprobe/#examples).
 
 ## Repository
 
