@@ -4,10 +4,10 @@
 
 ### Benchmarking Physical Plausibility of Robot World Models
 
-[![Paper](https://img.shields.io/badge/arXiv-coming_soon-b31b1b.svg)](https://rpbench.github.io/roboprobe/#abstract)
+[![Paper](https://img.shields.io/badge/arXiv-2611.32152-b31b1b.svg)](https://arxiv.org/pdf/2611.32152)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f5fbf)](https://rpbench.github.io/roboprobe/)
-[![GitHub](https://img.shields.io/badge/GitHub-Code_coming_soon-181717?logo=github)](https://github.com/rpbench/roboprobe)
-[![Benchmark](https://img.shields.io/badge/RP--Bench-891_videos-c9a227)](https://rpbench.github.io/roboprobe/#overview)
+[![GitHub](https://img.shields.io/badge/GitHub-Code_coming_soon-181717?logo=github)](https://github.com/RPbench/roboprobe)
+[![Dataset](https://img.shields.io/badge/🤗%20Dataset-RPBench-yellow)](https://huggingface.co/datasets/RoboProbe/RPBench)
 
 Five physical laws. Evidence-grounded metrics. An agent that audits them.
 
@@ -18,8 +18,9 @@ Five physical laws. Evidence-grounded metrics. An agent that audits them.
 ## Links
 
 - Project page: [rpbench.github.io/roboprobe](https://rpbench.github.io/roboprobe/)
-- Paper: coming soon
-- Code and RP-Bench: coming soon
+- Paper: [RoboProbe: Benchmarking Physical Plausibility of Robot World Models](https://arxiv.org/pdf/2611.32152)
+- Dataset: [RoboProbe/RPBench](https://huggingface.co/datasets/RoboProbe/RPBench)
+- Code: coming soon
 
 ## Overview
 
