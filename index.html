@@ -238,9 +238,7 @@ figure.fig img { display: block; width: 100%; height: auto; }
     <div class="ctas">
       <a href="https://arxiv.org/abs/2611.32152" target="_blank" rel="noopener">Paper (arXiv)</a>
       <a href="https://huggingface.co/datasets/RoboProbe/RPBench" target="_blank" rel="noopener">Dataset</a>
-      <a class="primary" href="#examples">Watch the examples</a>
-      <a href="#results">Results</a>
-      <a href="#overview">Figures</a>
+      <a href="https://github.com/Harvard-AI-and-Robotics-Lab/roboprobe" target="_blank" rel="noopener">Code</a>
     </div>
     <div class="stats">
       <div class="stat"><div class="big">0.894</div><div class="lab">average AUROC, five laws (Gemini 4 Argon: 0.828)</div></div>
@@ -267,7 +265,7 @@ figure.fig img { display: block; width: 100%; height: auto; }
   <section id="abstract">
     <p class="eyebrow">Paper</p>
     <h2>Abstract</h2>
-    <p class="abstract">Evaluating the physical plausibility of generated videos is critical for reliable robotic planning with world models. These videos inform action proposal and assessment before real-world execution, so undetected physical violations can lead to erroneous assessments of action feasibility and safety. Yet current video generators often produce physically implausible interactions. Detecting such violations directly with vision-language models (VLMs) remains challenging as physical verification requires evidence-grounded spatiotemporal reasoning beyond high-level semantic understanding. We develop five law-specific metrics for evaluating physical plausibility by combining spatiotemporal evidence from segmentation, tracking, 3D geometry, or appearance comparisons with targeted VLM reasoning: Contact fidelity, Object persistence, Solidity, Robot deformation, and Object deformation. Building on this metric suite, we introduce <b>RoboProbe</b>, an agentic evaluation framework that coordinates metric execution and selectively refines evaluations through constrained actions. To evaluate the physical plausibility of robot world models, we further introduce <b>RP-Bench</b>, with 761 human-labeled generated videos and 130 real demonstrations of 239 manipulation tasks from 12 robot datasets. On RP-Bench, all five metrics achieve AUROCs above 0.85 and outperform the evaluated learned judges, prior evaluators, and a frames-only Gemini baseline. Applying these metrics to five video generators reveals distinct patterns of physical violations across models, in both violation types and frequencies.</p>
+    <p class="abstract">Evaluating the physical plausibility of generated videos is critical for reliable robotic planning with world models. These videos inform action proposal and assessment before real-world execution, so undetected physical violations can lead to erroneous assessments of action feasibility and safety. Yet current video generators often produce physically implausible interactions. Detecting such violations directly with vision-language models (VLMs) remains challenging as physical verification requires evidence-grounded spatiotemporal reasoning beyond high-level semantic understanding. We develop five law-specific metrics for evaluating physical plausibility by combining spatiotemporal evidence from segmentation, tracking, 3D geometry, or appearance comparisons with targeted VLM reasoning: Contact fidelity, Object persistence, Solidity, Robot deformation, and Object deformation. Building on this metric suite, we introduce <b>RoboProbe</b>, an agentic evaluation framework that coordinates metric execution and selectively refines evaluations through constrained actions. To evaluate the physical plausibility of robot world models, we further introduce <b>RP-Bench</b>, with 761 human-labeled generated videos and 130 real demonstrations of 239 manipulation tasks from 12 robot datasets.</p>
   </section>
 
   <section id="method">
